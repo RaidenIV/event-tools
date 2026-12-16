@@ -343,6 +343,12 @@
         }
 
         @media print {
+            /* Keep browser headers and footers out of the page margins. */
+            @page { margin: 0; }
+            body { margin: 0; padding: 0.45in; }
+            .container { min-height: 0; }
+            .invoice-preview { height: auto; overflow: visible; }
+            .invoice-preview-wrapper { min-height: 0; }
             html { background: #ffffff !important; }
 h1 { display: none; }
             .nav-dropdown { display: none; }
